@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".ChuocDo">
+
+    <EditText
+        android:id="@+id/etTienCam"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:inputType="numberDecimal"
+        android:hint="Nhập số tiền"
+        android:layout_marginBottom="10dp"/>
+
+    <EditText
+        android:id="@+id/etNgayCam"
+        android:layout_width="match_parent"
+        android:textSize="25dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="ddmmyyyy"
+        android:maxLength="8"
+        android:layout_marginBottom="10dp"/>
+
+    <EditText
+        android:id="@+id/etLaiSuat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:inputType="numberDecimal"
+        android:hint="Lãi suất tự động hoặc nhập tay"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+
+        <Button
+            android:id="@+id/btnTinhTien"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tính tiền"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnXoa"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Xóa"
+            android:backgroundTint="@android:color/darker_gray"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvSoNgayCam"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Số ngày cầm: "
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/holo_blue_dark"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvTienLai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lãi: "
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/holo_blue_dark"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvTienTong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tổng: "
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/holo_blue_dark"/>
+
+</LinearLayout>
